@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Flame Grill Burgers - QR Menu</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Righteous:wght@400&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./src/styles/main.css" />
+  </head>
+  <body>
+    <!-- Loading Screen -->
+    <div id="loading-screen" class="loading-screen">
+      <div class="burger-loader">
+        <div class="bun-top"></div>
+        <div class="lettuce"></div>
+        <div class="tomato"></div>
+        <div class="patty"></div>
+        <div class="bun-bottom"></div>
+      </div>
+      <div class="loading-text">
+        <span>F</span><span>L</span><span>A</span><span>M</span><span>E</span>
+        <span>G</span><span>R</span><span>I</span><span>L</span><span>L</span>
+      </div>
+      <div class="loading-progress">
+        <div class="progress-bar"></div>
+      </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="nav">
+      <div class="nav-container">
+        <div class="nav-logo">
+          <img src="./src/assets/logo.svg" alt="Flame Grill" class="logo-img" />
+          <span class="logo-text">Flame Grill</span>
+        </div>
+        <div class="nav-menu">
+          <a href="#hero" class="nav-link active">Home</a>
+          <a href="#menu" class="nav-link">Menu</a>
+          <a href="#about" class="nav-link">About</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </div>
+        <div class="nav-burger">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+      <div class="hero-bg">
+        <div class="flame-animation"></div>
+        <div class="smoke-particles"></div>
+      </div>
+      <div class="hero-container">
+        <div class="hero-content">
+          <h1 class="hero-title">
+            <span class="title-line">FLAME</span>
+            <span class="title-line">GRILLED</span>
+            <span class="title-line">PERFECTION</span>
+          </h1>
+          <p class="hero-subtitle">
+            Experience the ultimate burger crafted with premium ingredients and
+            fired to perfection
+          </p>
+          <div class="hero-buttons">
+            <button class="btn btn-primary">
+              <span>View Menu</span>
+              <div class="btn-flame"></div>
+            </button>
+            <button class="btn btn-secondary">
+              <span>Order Now</span>
+            </button>
+          </div>
+        </div>
+        <div class="hero-burger">
+          <div class="burger-3d">
+            <div class="burger-layer bun-top"></div>
+            <div class="burger-layer lettuce"></div>
+            <div class="burger-layer tomato"></div>
+            <div class="burger-layer cheese"></div>
+            <div class="burger-layer patty"></div>
+            <div class="burger-layer bun-bottom"></div>
+          </div>
+          <div class="burger-glow"></div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <div class="scroll-arrow"></div>
+        <span>Scroll to explore</span>
+      </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section id="menu" class="menu">
+      <div class="section-header">
+        <h2 class="section-title">Our Menu</h2>
+        <p class="section-subtitle">
+          Flame-grilled to perfection, served with passion
+        </p>
+      </div>
+
+      <div class="menu-categories">
+        <button class="category-btn active" data-category="all">All</button>
+        <button class="category-btn" data-category="burgers">Burgers</button>
+        <button class="category-btn" data-category="sides">Sides</button>
+        <button class="category-btn" data-category="drinks">Drinks</button>
+        <button class="category-btn" data-category="desserts">Desserts</button>
+      </div>
+
+      <div class="menu-grid">
+        <!-- Burgers -->
+        <div class="menu-item" data-category="burgers">
+          <div class="item-image">
+            <img
+              src="./src/assets/classic-burger.jpg"
+              alt="Classic Flame Burger"
+            />
+            <div class="item-overlay">
+              <div class="flame-icon">🔥</div>
+            </div>
+          </div>
+          <div class="item-info">
+            <h3 class="item-name">Classic Flame Burger</h3>
+            <p class="item-description">
+              Juicy beef patty, fresh lettuce, tomato, onion, pickle, special
+              sauce
+            </p>
+            <div class="item-footer">
+              <span class="item-price">$12.99</span>
+              <button class="add-btn">
+                <span>+</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="burgers">
+          <div class="item-image">
+            <img
+              src="./src/assets/double-flame.jpg"
+              alt="Double Flame Deluxe"
+            />
+            <div class="item-overlay">
+              <div class="flame-icon">🔥🔥</div>
+            </div>
+          </div>
+          <div class="item-info">
+            <h3 class="item-name">Double Flame Deluxe</h3>
+            <p class="item-description">
+              Double beef patties, bacon, cheese, caramelized onions, BBQ sauce
+            </p>
+            <div class="item-footer">
+              <span class="item-price">$16.99</span>
+              <button class="add-btn">
+                <span>+</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="burgers">
+          <div class="item-image">
+            <img src="./src/assets/spicy-inferno.jpg" alt="Spicy Inferno" />
+            <div class="item-overlay">
+              <div class="flame-icon">🔥🌶️</div>
+            </div>
+          </div>
+          <div class="item-info">
+            <h3 class="item-name">Spicy Inferno</h3>
+            <p class="item-description">
+              Spicy beef patty, jalapeños, pepper jack, chipotle mayo, hot sauce
+            </p>
+            <div class="item-footer">
+              <span class="item-price">$14.99</span>
+              <button class="add-btn">
+                <span>+</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Sides -->
+        <div class="menu-item" data-category="sides">
+          <div class="item-image">
+            <img src="./src/assets/flame-fries.jpg" alt="Flame Fries" />
+            <div class="item-overlay">
+              <div class="flame-icon">🍟</div>
+            </div>
+          </div>
+          <div class="item-info">
+            <h3 class="item-name">Flame Fries</h3>
+            <p class="item-description">
+              Crispy golden fries with our signature seasoning
+            </p>
+            <div class="item-footer">
+              <span class="item-price">$4.99</span>
+              <button class="add-btn">
+                <span>+</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <div class="menu-item" data-category="sides">
+          <div class="item-image">
+            <img src="./src/assets/onion-rings.jpg" alt="Crispy Onion Rings" />
+            <div class="item-overlay">
+              <div class="flame-icon">🧅</div>
+            </div>
+          </div>
+          <div class="item-info">
+            <h3 class="item-name">Crispy Onion Rings</h3>
+            <p class="item-description">
+              Beer-battered onion rings served with ranch dip
+            </p>
+            <div class="item-footer">
+              <span class="item-price">$5.99</span>
+              <button class="add-btn">
+                <span>+</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Drinks -->
+        <div class="menu-item" data-category="drinks">
+          <div class="item-image">
+            <img src="./src/assets/craft-soda.jpg" alt="Craft Soda" />
+            <div class="item-overlay">
+              <div class="flame-icon">🥤</div>
+            </div>
+          </div>
+          <div class="item-info">
+            <h3 class="item-name">Craft Soda</h3>
+            <p class="item-description">House-made sodas in various flavors</p>
+            <div class="item-footer">
+              <span class="item-price">$2.99</span>
+              <button class="add-btn">
+                <span>+</span>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Desserts -->
+        <div class="menu-item" data-category="desserts">
+          <div class="item-image">
+            <img src="./src/assets/milkshake.jpg" alt="Flame Shake" />
+            <div class="item-overlay">
+              <div class="flame-icon">🍦</div>
+            </div>
+          </div>
+          <div class="item-info">
+            <h3 class="item-name">Flame Shake</h3>
+            <p class="item-description">
+              Thick vanilla milkshake with caramel swirl
+            </p>
+            <div class="item-footer">
+              <span class="item-price">$5.99</span>
+              <button class="add-btn">
+                <span>+</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+      <div class="about-container">
+        <div class="about-content">
+          <h2 class="section-title">Our Story</h2>
+          <p class="about-text">
+            At Flame Grill, we believe that every burger tells a story. Since
+            2020, we've been crafting extraordinary burgers using only the
+            finest ingredients, flame-grilled to perfection. Our passion for
+            quality and taste has made us the go-to destination for burger
+            lovers.
+          </p>
+          <div class="stats">
+            <div class="stat">
+              <span class="stat-number">10K+</span>
+              <span class="stat-label">Happy Customers</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">50+</span>
+              <span class="stat-label">Menu Items</span>
+            </div>
+            <div class="stat">
+              <span class="stat-number">5★</span>
+              <span class="stat-label">Average Rating</span>
+            </div>
+          </div>
+        </div>
+        <div class="about-image">
+          <div class="grill-animation">
+            <div class="grill-base"></div>
+            <div class="grill-grate"></div>
+            <div class="flame flame-1"></div>
+            <div class="flame flame-2"></div>
+            <div class="flame flame-3"></div>
+            <div class="smoke smoke-1"></div>
+            <div class="smoke smoke-2"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+      <div class="contact-container">
+        <div class="contact-info">
+          <h2 class="section-title">Find Us</h2>
+          <div class="info-item">
+            <span class="info-icon">📍</span>
+            <div>
+              <h3>Location</h3>
+              <p>123 Burger Street, Food City, FC 12345</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">📞</span>
+            <div>
+              <h3>Phone</h3>
+              <p>(555) 123-BURN</p>
+            </div>
+          </div>
+          <div class="info-item">
+            <span class="info-icon">🕒</span>
+            <div>
+              <h3>Hours</h3>
+              <p>Mon-Sun: 11:00 AM - 10:00 PM</p>
+            </div>
+          </div>
+        </div>
+        <div class="contact-form">
+          <h3>Send us a message</h3>
+          <form>
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea placeholder="Your Message" rows="5" required></textarea>
+            <button type="submit" class="btn btn-primary">
+              <span>Send Message</span>
+              <div class="btn-flame"></div>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="footer-container">
+        <div class="footer-logo">
+          <span class="logo-text">Flame Grill</span>
+        </div>
+        <div class="footer-social">
+          <a href="#" class="social-link">📘</a>
+          <a href="#" class="social-link">📷</a>
+          <a href="#" class="social-link">🐦</a>
+        </div>
+        <p class="footer-text">© 2025 Flame Grill. All rights reserved.</p>
+      </div>
+    </footer>
+
+    <script src="./src/placeholder-images.js"></script>
+    <script src="./src/main.js" type="module"></script>
+  </body>
+</html>
